@@ -9,6 +9,10 @@ Coagulante (PAC, sulfato de aluminio o cloruro férrico), hipoclorito, polímero
 
 Sin registro ni claves, funciona offline y todo queda en tu navegador. Ojo: la dosis automática es un punto de partida para el jar test, no una receta. El que manda es el jar test, el residual en red y el criterio del operador.
 
+## Historia del proyecto
+
+La idea y las cuentas vienen de hace años, de operar planta y hacer estas dosificaciones en el turno. La calculadora como herramienta quedó pendiente mucho tiempo y recién en diciembre de 2026 la retomé, la ordené y la publiqué. No nació de un día para el otro: es la cuenta de siempre, puesta en una página que se puede usar en el momento.
+
 ## Por qué así
 
 - **La página en un `index.html`, sin framework:** es una herramienta de turno, con manifest y service worker para instalarla y usarla offline. Tiene que abrir rápido, funcionar offline y no romperse porque cambió una dependencia. Si la necesito a las 3 de la mañana, no quiero un build entre la pregunta y la respuesta.
