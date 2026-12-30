@@ -11,7 +11,7 @@ Sin registro ni claves, funciona offline y todo queda en tu navegador. Ojo: la d
 
 ## Historia del proyecto
 
-La idea y las cuentas vienen de hace años, de operar planta y hacer estas dosificaciones en el turno. La calculadora como herramienta quedó pendiente mucho tiempo y recién en diciembre de 2026 la retomé, la ordené y la publiqué. No nació de un día para el otro: es la cuenta de siempre, puesta en una página que se puede usar en el momento.
+La idea y las cuentas vienen de operar planta y hacer estas dosificaciones en el turno. La calculadora como herramienta nació hacia 2024, quedó pendiente y recién en diciembre de 2026 la retomé, la ordené y la publiqué. No nació de un día para el otro: es la cuenta de siempre, puesta en una página que se puede usar en el momento.
 
 ## Por qué así
 
